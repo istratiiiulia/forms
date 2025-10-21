@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Forms</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cardo:ital,wght@0,400;0,700;1,400&family=Caudex:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+<body>
+
+    <div class="container">
+     <div classs="advertisment-1">
+        <div class="advertisment1">
+            <img src="/img/advertisment.jpg" alt="advertisment!">
+        </div>
+    </div>
+<section class="Forms">
+
+    <div class="text-input">
+        <h1>Text form</h1>
+            <form>
+            <label for="band">Write your favorite music band:</label><br>
+            <input type="text" id="band" name="band" ><br>
+            <div class="submit-reset">
+                <input type="submit" value="Submit">
+            </div>
+        </form>
+</div>
+
+
+
+    <div class="multiline-text-input">
+        <h1>Multiline form</h1>
+            <form>
+            <label for="fname">First name:</label><br>
+            <input type="text" id="fname" name="fname" ><br>
+            <label for="lname">Last name:</label><br>
+            <input type="text" id="lname" name="lname"><br>
+            <input type="submit" value="Submit">
+             
+        </form>
+</div>
+
+
+    <div class="radio-input">
+            <h1>Choose your favorite game:</h1>
+                <form>
+                        <input type="radio" id="the-witcher-3" name="fav_game" value="The Witcher 3">
+                        <label for="the-witcher-3">The Witcher 3</label><br>
+                        <input type="radio" id="elden-ring" name="fav_game" value="Elden Ring">
+                        <label for="elden-ring">Elden Ring</label><br>
+                        <input type="radio" id="scyrim" name="fav_game" value="Scyrim">
+                        <label for="scyrim">Scyrim</label><br>
+                        <input type="radio" id="phasmophobia" name="fav_game" value="Phasmophobia">
+                        <label for="phasmophobia">Phasmophobia</label><br>
+                        <input type="submit" value="Submit">
+                        <input type="reset" value="Reset">                
+                </form>
+    </div>
+
+    <div class="checkbox-input">
+        <h1>Select your favorite type of music:</h1>
+                <form>
+                    <input type="checkbox" id="rock" name="fav_music" value="Rock">
+                    <label for="rock"> Rock</label><br>
+                    <input type="checkbox" id="pop" name="fav_music" value="Pop">
+                    <label for="pop"> Pop</label><br>
+                    <input type="checkbox" id="jazz" name="fav_music" value="Jazz">
+                    <label for="jazz"> Jazz</label><br>
+                    <input type="checkbox" id="classical" name="fav_music" value="Classical">
+                    <label for="classical"> Classical</label><br>
+                    <input type="checkbox" id="metal" name="fav_music" value="metal and its subgenres">
+                    <label for="metal"> Metal and its subgenres</label><br>
+                    <input type="submit" value="Submit">
+                    <input type="reset" value="Reset">
+                    
+                </form>
+
+    </div>
+
+        <div class="number-input">
+            <h1>Choose a quantity (between 1 and 100):</h1>
+                <form>
+                        <label for="quantity">Quantity (between 1 and 100):</label>
+                        <input type="number" id="quantity" name="quantity" min="1" max="100">            
+                        <input type="submit" value="Submit">                         
+                        </form>
+                </div>
+
+                <div class="validation-input">
+                    <form>
+                            <label for="email">Email:</label><br>
+                            <input type="email" id="email" required><br>
+                            <label for="name-surname">Your name:</label><br>
+                            <input type="text" id="name"><br>
+                            <input type="number" id="age" name="age" min="12" placeholder="your age" required><br>
+
+                            <label> <input type="checkbox" required> Agree to terms </label><br>
+                            <input type="reset" value="Reset">
+                            <input type="submit" value="Submit">
+
+                    </form>
+                 </div>
+
+                 <div class="site-name-input">
+                    <h1>Find the site you want to visit:</h1>
+                    <form action="https://www.google.com/search" method="get" target="_blank">
+                    <label for="q">Site name:</label><br>
+                    <input type="text" name="q" placeholder="Write the site name" /><br>
+                    <input type="submit" value="Search">
+                    </form>
+                 </div>
+            
+            </section>
+            </div>
+    </body>
+</html> 

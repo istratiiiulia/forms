@@ -1,0 +1,101 @@
+
+
+body{   
+    background-color: rgb(24, 24, 24);
+
+}
+
+.Forms{
+    background-color: rgb(42, 42, 42);
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 0 100px rgba(255, 0, 0, 0.15);
+    max-width: 400px;
+    color:rgb(163, 0, 0);
+    margin: auto;
+}
+
+.Forms {
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+}
+
+div[class$="input"] {
+    background: #1b1b1b;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+}
+
+input[type="text"],
+input[type="number"],
+input[type="email"],
+input[type="action"],
+textarea {
+    width: 85%;
+    padding: 8px 10px;
+    margin-top: 6px;
+    margin-bottom: 12px;
+    border: 1px solid #333;
+    border-radius: 6px;
+    background: #121212;
+    color: #fff;
+    transition: 0.3s;
+}
+
+input[type="text"]:focus,
+input[type="number"]:focus,
+textarea:focus {
+    border-color: #e50914;
+    background: #181818;
+    outline: none;
+}
+
+input[type="submit"],
+input[type="reset"] {
+    background-color: #e50914;
+    border: none;
+    color: white;
+    padding: 10px 20px;
+    margin-top: 6px;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+input[type="submit"]:hover,
+input[type="reset"]:hover {
+    background-color: #ff1a1a;
+    transform: scale(1.05);
+}
+
+input[type="submit"]:active,
+input[type="reset"]:active {
+    transform: scale(0.97);
+    background-color: #b1060f;
+}
+
+.advertisment1 {
+    position: relative; 
+    padding-top: 20px;  
+}
+
+.advertisment1 {
+    position: absolute;
+    top: 0;   
+    right: 0;
+    width: 200px;
+    z-index: 10;
+}
+
+.advertisment1 img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+
+
